@@ -14,5 +14,5 @@ class Solution:
             ans = ans % (10 ** 9 + 7)
             # print(ans)
             n -= 1
-        print(ans)
+        # print(ans)
         return  ans

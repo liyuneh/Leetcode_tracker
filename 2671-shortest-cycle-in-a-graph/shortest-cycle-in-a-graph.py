@@ -1,6 +1,3 @@
-
-from collections import deque
-
 class Solution:
     def findShortestCycle(self, n: int, edges: list[list[int]]) -> int:
 

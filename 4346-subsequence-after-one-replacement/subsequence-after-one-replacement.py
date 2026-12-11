@@ -21,7 +21,7 @@ class Solution:
                 right[i] = j
                 i -= 1
             j -= 1
-
+        # print(left, right)
         for k in range(n):
             pref = k == 0 or left[k - 1] != -1
             suf = k == n - 1 or right[k + 1] != -1
